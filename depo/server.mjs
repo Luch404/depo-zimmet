@@ -37,6 +37,6 @@ createServer(async (request, response) => {
     response.writeHead(500, { "Content-Type": "text/plain; charset=utf-8" });
     response.end("Server error");
   }
-}).listen(port, "127.0.0.1", () => {
-  console.log(`Depo Teslim Takip: http://127.0.0.1:${port}/index.html`);
+}).listen(port, "0.0.0.0", () => {
+  console.log(`Depo Teslim Takip: http://0.0.0.0:${port}/index.html`);
 });
